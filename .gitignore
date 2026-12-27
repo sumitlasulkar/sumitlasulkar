@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+git add lib/
+git commit -m "Add lib folder"
+git push origin main
