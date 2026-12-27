@@ -1038,8 +1038,8 @@ export default function Home() {
       </AnimatePresence>
 
       <footer className="relative z-10 border-t border-rose-100 py-9 text-center text-sm text-[#8A5A67]">
-        © {new Date().getFullYear()} {data.about.name} • Built with Next.js, Framer Motion & Firebase
-      </footer>
+  © 2026 {data.about.name} • Built with Next.js, Framer Motion & Firebase
+    </footer>
     </div>
   );
 }
